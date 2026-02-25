@@ -314,7 +314,8 @@ body {
 }
 
 .signature-logo img {
-    max-width: 150px;
+    height: 50px;
+    width: auto;
     transition: var(--transition);
 }
 
