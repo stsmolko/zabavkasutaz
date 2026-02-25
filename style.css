@@ -413,6 +413,17 @@ body {
     opacity: 0.8;
 }
 
+.footer-bottom a {
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-bottom a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
 /* Responzívny dizajn */
 @media (max-width: 768px) {
     .hero-title {
